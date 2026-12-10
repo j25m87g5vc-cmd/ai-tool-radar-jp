@@ -1,0 +1,9 @@
+# AI Tool Radar JP
+
+> 海外で急成長中の日本未上陸・新興AIツール・SaaSの料金プラン、機能、海外ユーザーの本音口コミ（メリット・デメリット）を日本語で徹底解説する比較データベース。
+
+## 収録AIツールレビュー一覧
+
+- [Indexly.ai レビュー・料金・評判](./tools/indexly-ai.html): ChatGPT / Claude / Gemini / Perplexity 引用率追跡、llms.txt自動生成、Google即時インデックス統合SaaS（月$59〜、$1トライアル対応）
+- [AI Rankia レビュー・料金・評判](./tools/airankia.html): 256種の自律AIエージェントによるAI検索可視化・記事・PR・被リンク自動実行基盤（月$349〜、代理店バンドル対応）
+- [Remodeled AI レビュー・料金・評判](./tools/remodeled-ai.html): 実写の部屋・外観写真から63種の建築スタイルでAI改装＆不動産バーチャルステージング（無料15クレジット、月$13〜）

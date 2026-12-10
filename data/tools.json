@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "airankia",
+    "name": "AI Rankia",
+    "category": "AI検索・SEO",
+    "tagline": "ChatGPT・Google・AI検索での自社引用率を追跡し、コンテンツ・被リンク・PRまで自動実行するAIグロース基盤",
+    "startingPrice": "$349/月〜（紹介経由で初月50%OFF）",
+    "trialBadge": "初月50%OFF特典あり",
+    "bestFor": "SaaS企業・SEO代理店・ECブランド",
+    "officialUrl": "https://airankia.com/",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "indexly-ai",
+    "name": "Indexly.ai",
+    "category": "AI検索・SEO",
+    "tagline": "ChatGPT・Claude・Gemini・Perplexityでの引用スコア測定とllms.txt自動生成・Google即時インデックスを統合",
+    "startingPrice": "$59/月〜（$1お試しあり）",
+    "trialBadge": "$1トライアル対応",
+    "bestFor": "Webマーケ担当者・SaaS・D2C",
+    "officialUrl": "https://indexly.ai/",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "slug": "remodeled-ai",
+    "name": "Remodeled AI",
+    "category": "画像・デザイン・不動産",
+    "tagline": "スマホで撮った部屋・外観写真を63種類の建築スタイルでリアルにAI改装＆3Dルーム化。不動産バーチャルステージング対応",
+    "startingPrice": "$13/月〜（年払い$7.58/月・無料15クレジット）",
+    "trialBadge": "クレカ不要の無料枠あり",
+    "bestFor": "不動産仲介・インテリア・DIY改装",
+    "officialUrl": "https://remodeled.ai/",
+    "updatedAt": "2026-12-10"
+  }
+]
