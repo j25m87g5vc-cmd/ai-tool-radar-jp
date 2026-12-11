@@ -1,5 +1,16 @@
 [
   {
+    "slug": "ezugc-ai",
+    "name": "EzUGC",
+    "category": "動画・音声",
+    "tagline": "撮影も外注も不要、62種のAIモデルと300人超のAI演者でUGC動画広告を約2分で生成",
+    "startingPrice": "$49/月（Startupプラン）",
+    "trialBadge": "無料プランなし・3日間返金保証",
+    "bestFor": "EC事業者・D2Cブランド・動画広告を量産したいマーケティングチーム",
+    "officialUrl": "https://www.ezugc.ai/",
+    "updatedAt": "2026-12-12"
+  },
+  {
     "slug": "sparkreceipt",
     "name": "SparkReceipt",
     "category": "開発・業務自動化",
