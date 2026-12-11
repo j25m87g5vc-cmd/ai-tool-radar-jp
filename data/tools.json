@@ -1,5 +1,16 @@
 [
   {
+    "slug": "selecttranslate",
+    "name": "SelectTranslate",
+    "category": "文章・リサーチ",
+    "tagline": "無料モデル無制限＆20以上のAIエンジン搭載のブラウザ翻訳拡張機能",
+    "startingPrice": "無料（Plusプランは月額$9 / 年額$78）",
+    "trialBadge": "無料プラン（回数無制限）＆トライアルあり",
+    "bestFor": "海外記事・技術ドキュメント・論文PDF・動画字幕を日常的に読む人",
+    "officialUrl": "https://selecttranslate.com/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "rankgpt",
     "name": "RankGPT",
     "category": "AI検索・SEO",
