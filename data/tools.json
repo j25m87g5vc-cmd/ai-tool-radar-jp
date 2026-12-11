@@ -1,5 +1,16 @@
 [
   {
+    "slug": "datasort-app",
+    "name": "DataSort",
+    "category": "開発・業務自動化",
+    "tagline": "登録・クレカ不要で500行まで試せるAI搭載Excel・CSVクレンジング＆ダッシュボードツール",
+    "startingPrice": "無料（Day Pass $2.99〜 / 月額 $12.99〜）",
+    "trialBadge": "永久無料プランあり（登録・クレカ不要）",
+    "bestFor": "散らかったExcel・CSVの整形、重複削除、複数シート結合を手早く終わらせたい実務担当者やエンジニア",
+    "officialUrl": "https://datasort.app/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "selecttranslate",
     "name": "SelectTranslate",
     "category": "文章・リサーチ",
