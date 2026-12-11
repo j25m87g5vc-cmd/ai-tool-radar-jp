@@ -1,5 +1,16 @@
 [
   {
+    "slug": "easymeetingsai",
+    "name": "Easy Meetings AI",
+    "category": "開発・業務自動化",
+    "tagline": "会議ボット不要＆オフライン復旧対応のAI議事録・録音ツール",
+    "startingPrice": "$0（有料プランは年払い月額$10〜）",
+    "trialBadge": "永年無料Basicプランあり",
+    "bestFor": "会議にボットを入れたくない人や対面・不安定な回線環境でも録音したいチーム",
+    "officialUrl": "https://www.easymeetingsai.com/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "airankia",
     "name": "AI Rankia",
     "category": "AI検索・SEO",
