@@ -4,6 +4,7 @@
 
 ## 収録AIツールレビュー一覧
 
-- [Indexly.ai レビュー・料金・評判](./tools/indexly-ai.html): ChatGPT / Claude / Gemini / Perplexity 引用率追跡、llms.txt自動生成、Google即時インデックス統合SaaS（月$59〜、$1トライアル対応）
-- [AI Rankia レビュー・料金・評判](./tools/airankia.html): 256種の自律AIエージェントによるAI検索可視化・記事・PR・被リンク自動実行基盤（月$349〜、代理店バンドル対応）
-- [Remodeled AI レビュー・料金・評判](./tools/remodeled-ai.html): 実写の部屋・外観写真から63種の建築スタイルでAI改装＆不動産バーチャルステージング（無料15クレジット、月$13〜）
+- [Indexly.ai レビュー・料金・評判](./tools/indexly-ai.html): 4大AI検索での引用追跡＋llms.txt自動生成＋Google即時インデックス（$59/月〜）
+- [AI Rankia レビュー・料金・評判](./tools/airankia.html): 256種の自律AIエージェントによるAI検索グロース自動実行（$349/月〜）
+- [Remodeled AI レビュー・料金・評判](./tools/remodeled-ai.html): 部屋写真を63スタイルでAI改装＆不動産ステージング（$13/月〜）
+- [Easy Meetings AI レビュー・料金・評判](./tools/easymeetingsai.html): 会議ボット不要＆オフライン復旧対応のAI議事録・録音ツール（$0（有料プランは年払い月額$10〜））
