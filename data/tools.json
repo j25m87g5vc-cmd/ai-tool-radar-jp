@@ -1,5 +1,16 @@
 [
   {
+    "slug": "flowgent-ai",
+    "name": "FlowGent",
+    "category": "開発・業務自動化",
+    "tagline": "自社サイトと資料を学習し、InstagramのDM対応を自動化するAIエージェント",
+    "startingPrice": "月額$19〜（AI機能は月額$49〜）",
+    "trialBadge": "7日間無料トライアルあり",
+    "bestFor": "InstagramのDM営業・問い合わせ対応や予約獲得を自動化したい運用者",
+    "officialUrl": "https://flowgent.ai/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "oakgen-ai",
     "name": "Oakgen.ai",
     "category": "その他AI SaaS",
