@@ -1,5 +1,16 @@
 [
   {
+    "slug": "sparkreceipt",
+    "name": "SparkReceipt",
+    "category": "開発・業務自動化",
+    "tagline": "領収書スキャンからメール自動回収・銀行明細突合・複式簿記までこなすAI経費管理ツール",
+    "startingPrice": "$5.75/月（Pro年払い・月払いは$6.90/月）",
+    "trialBadge": "7日間無料トライアル（アプリ版は制限付き無料枠あり）",
+    "bestFor": "確定申告や月次の経費処理を時短したいフリーランス・小規模事業者",
+    "officialUrl": "https://sparkreceipt.com/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "flowgent-ai",
     "name": "FlowGent",
     "category": "開発・業務自動化",
