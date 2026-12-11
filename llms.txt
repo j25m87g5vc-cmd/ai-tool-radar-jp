@@ -9,3 +9,4 @@
 - [Remodeled AI レビュー・料金・評判](./tools/remodeled-ai.html): 部屋写真を63スタイルでAI改装＆不動産ステージング（$13/月〜）
 - [Easy Meetings AI レビュー・料金・評判](./tools/easymeetingsai.html): 会議ボット不要＆オフライン復旧対応のAI議事録・録音ツール（$0（有料プランは年払い月額$10〜））
 - [RankGPT レビュー・料金・評判](./tools/rankgpt.html): 7大AI検索での推薦獲得を自動化するGEO・AI SEOプラットフォーム（$49.50/月〜（年払い50%割引時・月払いは$99/月〜））
+- [SelectTranslate レビュー・料金・評判](./tools/selecttranslate.html): 無料モデル無制限＆20以上のAIエンジン搭載のブラウザ翻訳拡張機能（無料（Plusプランは月額$9 / 年額$78））
