@@ -13,3 +13,4 @@
 - [DataSort レビュー・料金・評判](./tools/datasort-app.html): 登録・クレカ不要で500行まで試せるAI搭載Excel・CSVクレンジング＆ダッシュボードツール（無料（Day Pass $2.99〜 / 月額 $12.99〜））
 - [AltText.ai レビュー・料金・評判](./tools/alttext-ai.html): WordPressやShopify等の画像にSEO・アクセシビリティ対応のaltテキストを自動生成する海外AIツール（月額$5〜表記（年額$49〜 / 買い切り50枚$3））
 - [Oakgen.ai レビュー・料金・評判](./tools/oakgen-ai.html): 画像・動画・音声・音楽を1つのクレジット残高で回せる海外AIクリエイティブスタジオ（US$19/月〜（米国・英国・対象欧州市場基準））
+- [FlowGent レビュー・料金・評判](./tools/flowgent-ai.html): 自社サイトと資料を学習し、InstagramのDM対応を自動化するAIエージェント（月額$19〜（AI機能は月額$49〜））
