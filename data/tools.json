@@ -1,5 +1,16 @@
 [
   {
+    "slug": "oakgen-ai",
+    "name": "Oakgen.ai",
+    "category": "その他AI SaaS",
+    "tagline": "画像・動画・音声・音楽を1つのクレジット残高で回せる海外AIクリエイティブスタジオ",
+    "startingPrice": "US$19/月〜（米国・英国・対象欧州市場基準）",
+    "trialBadge": "無料枠・トライアルの有無は公式サイトで要確認",
+    "bestFor": "画像や動画など複数メディアを同じ課金枠でまとめて生成したいクリエイター・制作チーム",
+    "officialUrl": "https://oakgen.ai/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "alttext-ai",
     "name": "AltText.ai",
     "category": "AI検索・SEO",
