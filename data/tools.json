@@ -1,5 +1,16 @@
 [
   {
+    "slug": "alttext-ai",
+    "name": "AltText.ai",
+    "category": "AI検索・SEO",
+    "tagline": "WordPressやShopify等の画像にSEO・アクセシビリティ対応のaltテキストを自動生成する海外AIツール",
+    "startingPrice": "月額$5〜表記（年額$49〜 / 買い切り50枚$3）",
+    "trialBadge": "無料25クレジット（クレカ不要）",
+    "bestFor": "商品画像や記事画像を大量に抱えるEC事業者・メディア運営者・制作会社",
+    "officialUrl": "https://alttext.ai/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "datasort-app",
     "name": "DataSort",
     "category": "開発・業務自動化",
