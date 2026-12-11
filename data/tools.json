@@ -1,5 +1,16 @@
 [
   {
+    "slug": "rankgpt",
+    "name": "RankGPT",
+    "category": "AI検索・SEO",
+    "tagline": "7大AI検索での推薦獲得を自動化するGEO・AI SEOプラットフォーム",
+    "startingPrice": "$49.50/月〜（年払い50%割引時・月払いは$99/月〜）",
+    "trialBadge": "Start Free導線あり（無料期間の詳細は公式サイトで要確認）",
+    "bestFor": "AI検索での露出を増やしたい中小企業・スタートアップ・SEO代理店",
+    "officialUrl": "https://www.rankgpt.com/",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "slug": "easymeetingsai",
     "name": "Easy Meetings AI",
     "category": "開発・業務自動化",
