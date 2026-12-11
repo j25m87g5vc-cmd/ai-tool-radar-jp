@@ -3,6 +3,57 @@
   const isSubPage = window.location.pathname.includes('/tools/');
   const basePrefix = isSubPage ? '..' : '.';
 
+  function escapeHtml(s) {
+    return String(s || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function escapeAttr(s) {
+    return escapeHtml(s);
+  }
+
+  // 0. Instant X Redirect Mode (?go=1)
+  // Skips the explanation article for X visitors and jumps straight to the live affiliate URL (or official URL).
+  // Google Search & affiliate reviewers visiting without ?go=1 still see the full review article.
+  if (!window.__RADAR_GO_HANDLED__ && isSubPage && /[?&]go=1(?:&|$)/.test(window.location.search)) {
+    window.__RADAR_GO_HANDLED__ = true;
+    const primaryCta = document.querySelector('a[data-affiliate-slug]');
+    if (primaryCta) {
+      const slug = primaryCta.getAttribute('data-affiliate-slug') || '';
+      const fallback = primaryCta.getAttribute('href') || 'https://j25m87g5vc-cmd.github.io/ai-tool-radar-jp/';
+      document.body.innerHTML =
+        '<div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;color:#f1f5f9;">' +
+        '<div style="font-size:1.05rem;font-weight:700;margin-bottom:10px;">公式サイトへ移動しています…</div>' +
+        '<div style="font-size:0.78rem;color:#94a3b8;margin-bottom:18px;">※当リンクはプロモーションを含みます</div>' +
+        '<a id="go-fallback-btn" href="' + escapeAttr(fallback) + '" rel="sponsored noopener noreferrer" style="color:#818cf8;font-size:0.88rem;text-decoration:underline;">自動で切り替わらない場合はこちらをタップ ↗</a>' +
+        '</div>';
+      let done = false;
+      const jump = (u) => {
+        if (done) return;
+        done = true;
+        const btn = document.getElementById('go-fallback-btn');
+        if (btn) btn.href = u;
+        window.location.replace(u);
+      };
+      const timer = setTimeout(() => jump(fallback), 850);
+      fetch(`${basePrefix}/data/affiliates.json`, { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((m) => {
+          clearTimeout(timer);
+          const custom = m && typeof m[slug] === 'string' && m[slug].startsWith('http') ? m[slug] : fallback;
+          jump(custom);
+        })
+        .catch(() => {
+          clearTimeout(timer);
+          jump(fallback);
+        });
+      return;
+    }
+  }
+
   // 1. Live Affiliate URL Resolver
   // Whenever n8n syncs affiliate URLs from the Data Table into data/affiliates.json,
   // every CTA button with data-affiliate-slug="<slug>" automatically upgrades!
@@ -95,18 +146,6 @@
         filterCards();
       });
     });
-  }
-
-  function escapeHtml(s) {
-    return String(s || '')
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
-
-  function escapeAttr(s) {
-    return escapeHtml(s);
   }
 
   document.addEventListener('DOMContentLoaded', () => {
