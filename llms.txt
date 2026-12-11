@@ -11,3 +11,4 @@
 - [RankGPT レビュー・料金・評判](./tools/rankgpt.html): 7大AI検索での推薦獲得を自動化するGEO・AI SEOプラットフォーム（$49.50/月〜（年払い50%割引時・月払いは$99/月〜））
 - [SelectTranslate レビュー・料金・評判](./tools/selecttranslate.html): 無料モデル無制限＆20以上のAIエンジン搭載のブラウザ翻訳拡張機能（無料（Plusプランは月額$9 / 年額$78））
 - [DataSort レビュー・料金・評判](./tools/datasort-app.html): 登録・クレカ不要で500行まで試せるAI搭載Excel・CSVクレンジング＆ダッシュボードツール（無料（Day Pass $2.99〜 / 月額 $12.99〜））
+- [AltText.ai レビュー・料金・評判](./tools/alttext-ai.html): WordPressやShopify等の画像にSEO・アクセシビリティ対応のaltテキストを自動生成する海外AIツール（月額$5〜表記（年額$49〜 / 買い切り50枚$3））
