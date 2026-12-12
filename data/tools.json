@@ -1,5 +1,16 @@
 [
   {
+    "slug": "twin-so",
+    "name": "Twin",
+    "category": "開発・業務自動化",
+    "tagline": "一文の指示でブラウザ操作から日常の雑務までこなす自律型AIエージェント",
+    "startingPrice": "公式サイトで要確認（クレジット消費型）",
+    "trialBadge": "公式サイトで要確認",
+    "bestFor": "メール整理・予約・見積比較など日常や業務の雑務をノーコードで丸投げしたい人",
+    "officialUrl": "https://twin.so/",
+    "updatedAt": "2026-12-12"
+  },
+  {
     "slug": "creatify-ai",
     "name": "Creatify",
     "category": "動画・音声",
