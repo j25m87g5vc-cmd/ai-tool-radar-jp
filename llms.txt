@@ -16,3 +16,4 @@
 - [FlowGent レビュー・料金・評判](./tools/flowgent-ai.html): 自社サイトと資料を学習し、InstagramのDM対応を自動化するAIエージェント（月額$19〜（AI機能は月額$49〜））
 - [SparkReceipt レビュー・料金・評判](./tools/sparkreceipt.html): 領収書スキャンからメール自動回収・銀行明細突合・複式簿記までこなすAI経費管理ツール（$5.75/月（Pro年払い・月払いは$6.90/月））
 - [EzUGC レビュー・料金・評判](./tools/ezugc-ai.html): 撮影も外注も不要、62種のAIモデルと300人超のAI演者でUGC動画広告を約2分で生成（$49/月（Startupプラン））
+- [Creatify レビュー・料金・評判](./tools/creatify-ai.html): 商品URLを貼るだけでAIアバター付きのSNS広告動画を量産できるAI動画生成プラットフォーム（月額10ドル〜（年払い割引適用時・無料体験枠あり））
