@@ -1,5 +1,16 @@
 [
   {
+    "slug": "llmpulse-ai",
+    "name": "LLM Pulse",
+    "category": "AI検索・SEO",
+    "tagline": "ChatGPTやPerplexity等のAI検索での自社露出・引用を自動追跡するGEOプラットフォーム",
+    "startingPrice": "€49/月〜",
+    "trialBadge": "14日間無料トライアル",
+    "bestFor": "AI検索（GEO/AEO）の露出計測を自動化したいSEO担当者・事業会社・エージェンシー",
+    "officialUrl": "https://llmpulse.ai/",
+    "updatedAt": "2026-12-13"
+  },
+  {
     "slug": "twin-so",
     "name": "Twin",
     "category": "開発・業務自動化",
