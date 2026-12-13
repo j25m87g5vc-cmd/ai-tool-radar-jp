@@ -19,3 +19,4 @@
 - [Creatify レビュー・料金・評判](./tools/creatify-ai.html): 商品URLを貼るだけでAIアバター付きのSNS広告動画を量産できるAI動画生成プラットフォーム（月額10ドル〜（年払い割引適用時・無料体験枠あり））
 - [Twin レビュー・料金・評判](./tools/twin-so.html): 一文の指示でブラウザ操作から日常の雑務までこなす自律型AIエージェント（公式サイトで要確認（クレジット消費型））
 - [LLM Pulse レビュー・料金・評判](./tools/llmpulse-ai.html): ChatGPTやPerplexity等のAI検索での自社露出・引用を自動追跡するGEOプラットフォーム（€49/月〜）
+- [Documentation.AI レビュー・料金・評判](./tools/documentation-ai.html): 人間とAIエージェント双方に読ませる次世代ドキュメント基盤（$0/forever（有料プランは年払い時$55/月〜））
