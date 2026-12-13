@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://j25m87g5vc-cmd.github.io/ai-tool-radar-jp/sitemap.xml
