@@ -1,5 +1,16 @@
 [
   {
+    "slug": "omneky",
+    "name": "Omneky",
+    "category": "マーケティング・営業",
+    "tagline": "画像・動画広告の生成からMeta・Google等への配信・分析まで一気通貫で回すAI広告プラットフォーム",
+    "startingPrice": "月額$29〜（年払い$24〜）",
+    "trialBadge": "7日間無料トライアル",
+    "bestFor": "大量の広告クリエイティブを高速検証したいマーケター・広告代理店・D2C事業者",
+    "officialUrl": "https://www.omneky.com/",
+    "updatedAt": "2026-12-14"
+  },
+  {
     "slug": "documentation-ai",
     "name": "Documentation.AI",
     "category": "開発・業務自動化",
