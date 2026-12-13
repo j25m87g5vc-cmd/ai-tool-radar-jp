@@ -1,5 +1,16 @@
 [
   {
+    "slug": "documentation-ai",
+    "name": "Documentation.AI",
+    "category": "開発・業務自動化",
+    "tagline": "人間とAIエージェント双方に読ませる次世代ドキュメント基盤",
+    "startingPrice": "$0/forever（有料プランは年払い時$55/月〜）",
+    "trialBadge": "クレカ不要・無料Starterプランあり（初回10,000 AIクレジット付）",
+    "bestFor": "API仕様書や製品ドキュメントの保守・AI検索対応を低コストで自動化したい開発チームやSaaS事業者",
+    "officialUrl": "https://documentation.ai/",
+    "updatedAt": "2026-12-13"
+  },
+  {
     "slug": "llmpulse-ai",
     "name": "LLM Pulse",
     "category": "AI検索・SEO",
