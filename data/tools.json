@@ -1,5 +1,16 @@
 [
   {
+    "slug": "interviewman",
+    "name": "InterviewMan",
+    "category": "その他AI SaaS",
+    "tagline": "画面共有に映らないステルス搭載のリアルタイムAI面接アシスタント",
+    "startingPrice": "$12/月（年額$144一括）または $30/月",
+    "trialBadge": "クレカ不要・初回20分無料",
+    "bestFor": "英語面接やLeetCode・システム設計対策をコスパ良く進めたい求職者・エンジニア",
+    "officialUrl": "https://interviewman.com/",
+    "updatedAt": "2026-12-15"
+  },
+  {
     "slug": "omneky",
     "name": "Omneky",
     "category": "マーケティング・営業",
